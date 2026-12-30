@@ -16,4 +16,3 @@ The Vite server binds to localhost. Do not expose it to a network when using loc
 Profile, farm, field, crop and irrigation preview entries use browser local storage. Weather, community aggregates, scientific assessments, AI Advisor and operational admin data remain unavailable until their services are connected.
 
 See [frontend phase notes](docs/FRONTEND_PHASES_5_TO_11.md) and [Phase 4 notes](docs/PHASE_4.md).
-
